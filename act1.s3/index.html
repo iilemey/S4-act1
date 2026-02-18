@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andare - Zapatería</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <a href="#" class="logo">Andare</a>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#menu">Colección</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <div class="header-actions">
+        <button class="theme-toggle" id="theme-btn">🌙</button>
+        <div class="cart-icon" onclick="alert('Aquí se abriría el carrito.')">
+            🛒 <span class="cart-count" id="cart-count">0</span>
+        </div>
+    </div>
+</header>
+
+<section class="hero" id="inicio">
+    <div class="hero-content">
+        <h1>Cada paso con estilo</h1>
+        <p>Diseños modernos que combinan elegancia, tendencia y comodidad.</p>
+        <a href="#menu" class="btn-cta">Explorar colección</a>
+    </div>
+</section>
+
+<section class="menu-section" id="menu">
+    <h2 class="section-title">Nuestra Colección</h2>
+
+    <div class="products-grid">
+
+        <div class="product-card">
+            <img src="https://ss550.liverpool.com.mx/xl/1146905192.jpg" alt="Tacones">
+            <div class="product-info">
+                <h3>Tacones</h3>
+                <p>Elegancia y sofisticación para ocasiones especiales.</p>
+                <div class="product-footer">
+                    <span class="price">$1200</span>
+                    <button class="btn-add" onclick="addToCart()">Añadir</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://www.avocadozapatos.com/cdn/shop/products/c195008tan2balerinadepielconmonodelgadohechoamano.jpg?v=1665084350" alt="Flats">
+            <div class="product-info">
+                <h3>Flats</h3>
+                <p>Comodidad y estilo para el día a día.</p>
+                <div class="product-footer">
+                    <span class="price">$1500</span>
+                    <button class="btn-add" onclick="addToCart()">Añadir</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://i5.walmartimages.com/asr/a0a93998-49f2-45ac-a2a3-104b564ee1a8.bb7e5448d3f46b66e9834342a933b7b4.jpeg" alt="Sneakers">
+            <div class="product-info">
+                <h3>Sneakers</h3>
+                <p>Versátiles y modernos para un look urbano.</p>
+                <div class="product-footer">
+                    <span class="price">$1400</span>
+                    <button class="btn-add" onclick="addToCart()">Añadir</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer id="contacto">
+    <h3>Andare</h3>
+    <p>📍 Ciudad Tenni</p>
+    <p>📞 +1 234 567 890</p>
+    <p>✉️ hola@andare.com</p>
+    <p class="copyright">© 2026 Todos los derechos reservados.</p>
+</footer>
+
+<div class="notification" id="notification">
+    Producto añadido al carrito
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
